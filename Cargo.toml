@@ -8,6 +8,7 @@ keywords = ["dns", "dnscrypt", "doh", "dns-stamps", "odoh"]
 readme = "README.md"
 license = "ISC"
 repository = "https://github.com/jedisct1/rust-dnsstamps"
+include = ["/src/**/*.rs", "/README.md"]
 
 [dependencies]
 ct-codecs = "1.1.7"
