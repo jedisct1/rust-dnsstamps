@@ -1,6 +1,6 @@
 [package]
 name = "dnsstamps"
-version = "0.1.11"
+version = "0.1.12"
 edition = "2018"
 authors = ["Frank Denis <github@pureftpd.org>"]
 description = "Create and serialize DNS stamps (sdns://) for DNSCrypt, DNS over HTTPS (DoH), Oblivious DoH (ODoH), and relays."
