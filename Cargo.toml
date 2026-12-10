@@ -11,5 +11,5 @@ repository = "https://github.com/jedisct1/rust-dnsstamps"
 include = ["/src/**/*.rs", "/README.md"]
 
 [dependencies]
-ct-codecs = "1.1.7"
-byteorder = "1.5.0"
+ct-codecs = "1.1.8"
+byteorder = "1.5.1"
